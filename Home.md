@@ -1,8 +1,8 @@
 # Power Apps Pumpkin Framework
 This framework is designed to allow you to build rapidly deployable attractive and responsive PowerApps. The focus of this framework is to maximize time to value by removing interface design decisions and applying a set of rules, so many apps can be built in a brand compliant manner.
 
-Credit where Credit is due
-A large part of this framework is due to the ground breaking, diligent and dignified research by Sancho Harker, also known as I am Man Cat. Please check out Sancho's work HERE, Twitter Etc
+## Credit where Credit is due
+A large part of this framework is due to the ground breaking, diligent and dignified research by **Sancho Harker**, also known as I am Man Cat. Please check out Sancho's work HERE, Twitter Etc
 
 # Tips for success
 Remember when authoring Power Apps that the Maker Experience has the app zoomed right out. What looks small in the maker will look huge on a 4k screen if not responsive. 
