@@ -11,7 +11,7 @@ Space Counts - try to avoid crowding the screen with huge controls, less is more
 # The Template - The Framework
 The Power Apps Pumpkin Framework takes from its approach from Cascading Style Sheets (CSS), where design style decisions are cascaded down using the WITH and Patch statements to support the cascade of data. Meaning that a complex yet easy to navigate structure is provided for each control.
 
-## =Color Framework
+## Color Framework
 The color framework is designed to work at scale across an organization and utilizes a Power Apps component to drive the color scheme from a managed solution deployed to each environment.
 
 ## The Reusable Components Framework
