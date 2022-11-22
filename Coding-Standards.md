@@ -25,6 +25,8 @@ Naming conventions are fundamental when designing professional canvas apps. They
 
 <img width="704" alt="image" src="https://user-images.githubusercontent.com/55260385/203296069-60b2a348-f2fb-45af-95bf-9dcad6f4da72.png">
 
+Also, see Collections and Datasources Naming below!
+
 ### Notes on the functional group
 When choosing a naming for a functional group, think about the underlying data or concept that the controls act upon. For example, if a gallery has the data source of the Contact table, you may choose if there is only one contact gallery in your app to name it gal Contacts with, say, the full name field displayed in a label, and this might be the only label control in that gallery. So what to call it? lblFullName seems like a great idea; I would suggest going simple and just using lblContact unless the gallery starts to become complex and display many labels, then it’s time to refractor. 
 
@@ -98,11 +100,25 @@ Screens that differ from the design thinking (unless simple success or navigatio
 * Block comments, achieved with /* and */ are advises at the start of blocks of functionality to explain their purpose. Please do not use  trailing *,”,=,_ or any other characters to show these sections off, they are frustrating to maintain and make the overall code harder to read
 
 * Block comments should follow the below layout, if you need to highlight a comment of significance please, insert and mark the comment as IMPORTANT after the first /* comment. 
-`/* IMPORTANT (if important)
-TITLE IN CAPITAL LETTERS
-Explanation in lower case
-Key points (a bullet pointed list with hyphens as the bullets, this can be used to pull doc strings from power apps)
-- Key point 1`
-- Key point 2`
-- Et
-*/`
+
+<img width="760" alt="image" src="https://user-images.githubusercontent.com/55260385/203353809-885f8053-e31f-4cee-bebb-16386f03b1fb.png">
+
+* Doc strings can be created from block comments using a 3rd party tool from [GitHub - sebastian-muthwill/powerapps-docstring: PowerApps-docstring is a console based, pipeline ready application that automatically generates user and technical documentation for Power Apps.](https://github.com/sebastian-muthwill/powerapps-docstring)
+
+* Documentation for Collections is paramount. While PowerApps provides functionality for identifying Variable locations within the maker experience, no such feature exists at this time for Collections. The consumption of collections can be observed by commenting out the source of the collection on the Collect() or ClearCollect() statement. Unfortunately, the declarative nature of powerapps can make finding the location of these collections difficult. It is always recommended that you provide the location of Collect style statements in the OnVisible function of a screen. If collections are used across many screens, it is also advisable to mark them as such.
+
+## Maintaining documentation
+If documentation is not updated and maintained, it is useless and can be more costly to developers than no documentation at all! In communicating estimates for work to be carried out, you should always factor in time to maintain the documentation; fixes without comments or documentation will cost more in the long run.
+
+## External documentation locations
+While there are many options for storing documentation externally, this standards document strongly suggests that the location be Azure DevOps in the form of Wiki Markdown files. These files can be linked to Work Items within DevOps and are an excellent way of tying all the threads of a project together.
+
+If the IT department you are working with does not support DevOps alternate arrangements should be made.
+
+# Collections and Data
+The naming and use of Collections and Data sources, along with variables, are the most likely cause of bugs and errors in a canvas app workload. Therefore, the naming and use of both these items should be tightly controlled and have been thought to use applied at design time.
+
+## Naming of Collections and Data Sources
+Though the naming of Data Sources may be outside of you control, the naming of data sources you are responsible for making should follow the Data Verse method of naming convention, where by the pluralised name for the data contained be the name of the data source.
+The Names of collections on the other hand are always controlled by the maker. There are no excuses for poor collection naming within an app.
+The naming of collections should follow this pattern, col in lower case should prefix all collections no matter their use. The name of the data source should then follow and if required be suffixed with the collections use.
