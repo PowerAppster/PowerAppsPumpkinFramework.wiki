@@ -24,3 +24,44 @@ Naming conventions are fundamental when designing professional canvas apps. They
 **Standard naming conventions for controls should be as follows.**
 
 <img width="704" alt="image" src="https://user-images.githubusercontent.com/55260385/203296069-60b2a348-f2fb-45af-95bf-9dcad6f4da72.png">
+
+### Notes on the functional group
+When choosing a naming for a functional group, think about the underlying data or concept that the controls act upon. For example, if a gallery has the data source of the Contact table, you may choose if there is only one contact gallery in your app to name it gal Contacts with, say, the full name field displayed in a label, and this might be the only label control in that gallery. So what to call it? lblFullName seems like a great idea; I would suggest going simple and just using lblContact unless the gallery starts to become complex and display many labels, then it’s time to refractor. 
+
+## Enhanced naming for complex workloads
+Quite often when reviewing work we find the screen name added to the end of the control name, this is done to assist in navigating the control screen or if duplicate controls are on many screens. If an app is well architected, there should be no need for screen specific names in addition to the above. Naming of things within the app should be a consideration at inception.  That said, this is not always possible and you may find you have the need to extend the naming convention to include the screen name. Please note that the use of an underscore here is valid and should ONLY be used in this situation to denote screen location.
+
+If you are required to extend the names with the screen name, please use the following pattern.
+For the screen ‘Main Screen’ the convention would be as follows
+
+<img width="565" alt="image" src="https://user-images.githubusercontent.com/55260385/203296716-30d5d48c-d676-4877-b2ee-6cf5ff0550a3.png">
+
+Authors note: I find this complex as **screen names should always be human-readable**, and a screen name should have spaces where needed. The net result is the need to shorten or abbreviate the screen name. So that you know, I really hate this approach :)
+
+# Basic Naming types
+Below is a list of common naming for the three-letter abbreviations on controls. PLEASE, where possible, stick to this common approach.
+
+| **Control**                                 | **Abbreviation** | **Comment**                                                                                                                                                |
+|---------------------------------------------|:------------------:|------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Combo box                                   | cbx              |                                                                                                                                                            |
+| Components                                  | cmp              | The SOURCE of the component in a library should be prefixed with src and then the name of the component, see below for more information on components      |
+| Data Table                                  | tbl              |  Slimlar to galleries should user the name of the datasource as part of the table name.                                                                    |
+| Date picker                                 | dtp              |                                                                                                                                                            |
+| Drop down                                   | dpn              |                                                                                                                                                            |
+| Form                                        | frm              |                                                                                                                                                            |
+| Gallery                                     | gal              | Please try to name galleries with a reference to the data source to which they pertain. It makes for far easier identification the type of data in an app. |
+| Html text                                   | htm              |                                                                                                                                                            |
+| Icon                                        | icn              |                                                                                                                                                            |
+| Image                                       | img              |                                                                                                                                                            |
+| Label                                       | lbl              |                                                                                                                                                            |
+| Power Platform Component framework controls | pcf              |                                                                                                                                                            |
+| Shapes                                      | shp              | Shapes of any kind, including layout. Please be descriptive of their use and intent.                                                                       |
+| Slider                                      | sdr              |                                                                                                                                                            |
+| Text input                                  | txt              |                                                                                                                                                            |
+| timer                                       | tmr              |                                                                                                                                                            |
+| **LAYOUT ELEMENTS**                         |  |                                                                                                                                            |
+| Group                                       | grp              |                                                                                                                                                            |
+| Container                                   | cnt              |                                                                                                                                                            |
+| Horizontal container                        | hzn              |                                                                                                                                                            |
+| Vertical container                          | vrt              |                                                                                                                                                            |
+
