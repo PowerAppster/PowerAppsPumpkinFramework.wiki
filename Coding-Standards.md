@@ -98,11 +98,11 @@ Screens that differ from the design thinking (unless simple success or navigatio
 * Block comments, achieved with /* and */ are advises at the start of blocks of functionality to explain their purpose. Please do not use  trailing *,”,=,_ or any other characters to show these sections off, they are frustrating to maintain and make the overall code harder to read
 
 * Block comments should follow the below layout, if you need to highlight a comment of significance please, insert and mark the comment as IMPORTANT after the first /* comment. 
-/* IMPORTANT (if important)
-TITLE IN CAPITAL LETTERS
-Explanation in lower case
-Key points (a bullet pointed list with hyphens as the bullets, this can be used to pull doc strings from power apps)
-- Key point 1
-- Key point 2
-- Etc
-*/
+`/* IMPORTANT (if important)`
+`TITLE IN CAPITAL LETTERS`
+`Explanation in lower case`
+`Key points (a bullet pointed list with hyphens as the bullets, this can be used to pull doc strings from power apps)`
+`- Key point 1`
+`- Key point 2`
+`- Etc`
+`*/`
