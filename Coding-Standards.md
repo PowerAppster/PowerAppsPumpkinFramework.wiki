@@ -65,3 +65,12 @@ Below is a list of common naming for the three-letter abbreviations on controls.
 | Horizontal container                        | hzn              |                                                                                                                                                            |
 | Vertical container                          | vrt              |                                                                                                                                                            |
 
+## Distinct names
+All Controls in Power Apps MUST be given Distinct names, as such, you should think carefully about applying simple names to your apps, as this can become problematic later when a control with a simple name say “lblTitle” on the home page, is then on subsequent pages with an extended page specific name such as “lblEditTitle”, lblSaveTitle” and so on. It would better on the Home page to have “lblHomeTitle” to keep naming consistent.
+
+## Screens
+The naming of screens is unique in Power Platform concept; these are read aloud when if an end user requires a screen reader. As such meaningful and human-readable names to screens should be added. It is ALWAYS recommended to test out screen names with a screen reader before sending an app to production. 
+
+Screen names should try and communicate the function of a screen
+
+# Commenting code
