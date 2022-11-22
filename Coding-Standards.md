@@ -25,7 +25,7 @@ Naming conventions are fundamental when designing professional canvas apps. They
 
 <img width="704" alt="image" src="https://user-images.githubusercontent.com/55260385/203296069-60b2a348-f2fb-45af-95bf-9dcad6f4da72.png">
 
-Also, see Collections and Datasources Naming below!
+[Also see Collections and Datasouces Naming below.](https://github.com/PowerAppster/PowerAppsPumpkinFramework/wiki/Coding-Standards#naming-of-collections-and-data-sources)
 
 ### Notes on the functional group
 When choosing a naming for a functional group, think about the underlying data or concept that the controls act upon. For example, if a gallery has the data source of the Contact table, you may choose if there is only one contact gallery in your app to name it gal Contacts with, say, the full name field displayed in a label, and this might be the only label control in that gallery. So what to call it? lblFullName seems like a great idea; I would suggest going simple and just using lblContact unless the gallery starts to become complex and display many labels, then it’s time to refractor. 
@@ -122,3 +122,38 @@ The naming and use of Collections and Data sources, along with variables, are th
 Though the naming of Data Sources may be outside of you control, the naming of data sources you are responsible for making should follow the Data Verse method of naming convention, where by the pluralised name for the data contained be the name of the data source.
 The Names of collections on the other hand are always controlled by the maker. There are no excuses for poor collection naming within an app.
 The naming of collections should follow this pattern, col in lower case should prefix all collections no matter their use. The name of the data source should then follow and if required be suffixed with the collections use.
+
+## Exceptions
+Test Collections should always be prefixed with colTest_Datasource to delineate collections designed for testing. Please ensure that all test collections are removed from an app prior to going into production.
+
+## Use of Collections
+Data within a Canvas app can be thought of in various ways. There are often setting, type and categorical data that will, theoretically, be smaller in size than the main transactional set of data, think here of orders as the main transaction and order type as a category. You should always assess any data source for its ability to grow beyond delegation limits before collection the data. The general rule of thumb is if a data set is 2.5x below the 2000 records limit AND that the number of records is likely to remain at that level for the foreseeable future then it MAY be a viable candidate for collection.
+
+When collecting data, data should be filtered, if possible, to limit the records needed to the specific needs of the use case the app is addressing.
+Having collections over 500 rows in size does slow down the performance of an app, especially on mobile devices. It is highly advisable to try and limit yourself to this 500 record limit.
+
+If using Microsoft Dataverse as a data source, the use of Views is highly recommended put as much processing as possible on the data layer, making full use of the advanced filtering available.
+
+For more complex data gathering solutions, Microsoft Power Automate Flows can also be used to run complex data requests using API calls and server side filtering to limit the impact on canvas performance. Flow can also be used to call Server side Stored Procedures (SPROCS) on SQL and TSQL servers.
+
+**NOTE**: please read carefully the section on delegation and testing for delegation when collecting or filtering data. It is imperative that these tests are made to prevent serious flaws in the applications you make.
+
+## Debugging and testing
+Though Power Apps comes with debugging tools, collection views and other features, keeping an eye on the data that is critical to your workload can be challenging. If consuming datasets with a large number of columns, scrolling back and forth can make you miss information, causes data blindness and makes for a generally stressful build. 
+It is therefore recommended that you provide yourself with tools to help you debug and test workloads. There can be places off canvas in a debug panel or on a separate screen. 
+
+Collection and data debugging, and testing should be done with extreme care. It is highly recommended that data fields in your chosen datasource be checked off by an independent tester. 
+
+See delegation testing for more information on collection and data testing. 
+
+# Design thinking
+Where possible, there should be one and only one way to do something in an app. This refers primarily to code implementations, yet can also be applied to the general design of how controls interact within the. For example, if there are many places in an app to update a specific record, the app should be constructed in such a way that there is ONE place where this happens, ideally a screen but could also be a component. With context parsed to the screen or component to provide any specific actions relevant to the source of the request. This is unless there is good design reasons to split data set submits to different screens. 
+
+The perfect example of this is a simple success screen. The function of this said success screen is to purely information the use to the status of their action. As such, it would wasteful not to allow the screen to be used as a failure or error screen too. Many actions can link to the success screen, with the type of submission, status and others parsed in via a multidimensional variable (record). 
+
+## Context Encapsulation
+Encapsulated code is one of the four tenants of object oriented coding. It is where code execution is contained within a function or object, this is specifically important in canvas apps for variables. The advantage here is that code cannot ‘escape’ and cross contaminate variables on other screens. You can also find this encapsulated feature in the With function. With allows you to create function like variables that only exist in side that with block and subsequent nested with blocks. 
+
+### Screen Context
+Context  variables  differ from global variables in their scope. A local variable in canvas apps used to mean a variable scoped to the screen in which it was created using the UpdateContext() function. This is no longer the case with other variables now also having defined scope, however in this variable use case we well look at variables within a screen. Note global variables are sometime referred to as Set variables as the function to define these is Set(). 
+
