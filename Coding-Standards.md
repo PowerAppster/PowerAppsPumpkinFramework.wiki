@@ -73,4 +73,28 @@ The naming of screens is unique in Power Platform concept; these are read aloud 
 
 Screen names should try and communicate the function of a screen
 
-# Commenting code
+# Commenting Code
+Essential to any maintainable app, code comments should be planned and discussed as part of any workload. Referring back to the first part of this document, the nature of canvas apps and their declarative nature an app, commenting practices must be agreed upon with developers and the organisation who will adopt your work. 
+
+You will always thank someone for commenting code!
+
+## Self Documenting code
+With proper naming of variables and controls with the addition of proper comments, self-documenting code is possible within power apps. While 3rd party external parsers are available, there is currently no substitute for a structured commenting standard within Power Apps.
+
+Self-documenting code is further enhanced with the use of the WITH() function, which can be used to break down complex formulas and create human-readable formulas.
+
+TK-EXAMPLE TO COME
+
+## Commenting Standard
+At the App level, comments should be placed in the On Start function of the app, so as to explain the location of documentation within the app itself and synopsis of the application function. Though this is an important location for documentation, please keep it brief so as not to encumber developers using the on-app start to store settings data.
+
+A documentation screen is advisable for all but the simplest of apps. For apps requiring a large amount of documentation, you should consider surfacing this information either with a PDF reader or via links to a location storing the information if the docs run to many pages.
+While the On Visible property of a screen should contain any oddities of that screen’s operation, the documentation screen should try to speak to the code design methods employed within the workload. For example, if you have built the app around a central coding concept, and have controls that speak to that concept, their linkages, via Variable or Select calls, should be noted. With so many ways of achieving the same goals within power apps, it’s imperative that the thinking of the makers is communicated.
+
+Screens that differ from the design thinking (unless simple success or navigation screens) should be documented; however, it is preferred that an attempt be made to re-architect these screens to fit the design thinking within the wider app; unless performance gains were achieved.
+
+### Helpful tips for documenting code
+* Speak to where “stuff” lives within your app if a Boolean variable is triggering a toggle, please name the toggles triggered by this event in a comment.
+* Block comments, achieved with /* and */ are advises at the start of blocks of functionality to explain their purpose. Please do not use  trailing *,”,=,_ or any other characters to show these sections off, they are frustrating to maintain and make the overall code harder to read
+
+* Block comments should follow the below layout, if you need to highlight a comment of significance please, insert and mark the comment as IMPORTANT after the first /* comment. 
