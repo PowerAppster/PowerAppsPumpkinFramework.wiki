@@ -23,7 +23,7 @@ Naming conventions are fundamental when designing professional canvas apps. They
 
 **Standard naming conventions for controls should be as follows.**
 
-<img width="704" alt="image" src="https://user-images.githubusercontent.com/55260385/203296069-60b2a348-f2fb-45af-95bf-9dcad6f4da72.png">
+![image](https://user-images.githubusercontent.com/55260385/204061561-82ff181b-7eb5-4f3b-98a9-8ef7f3517696.png)
 
 [Also see Collections and Datasouces Naming below.](https://github.com/PowerAppster/PowerAppsPumpkinFramework/wiki/Coding-Standards#naming-of-collections-and-data-sources)
 
@@ -36,7 +36,7 @@ Quite often when reviewing work we find the screen name added to the end of the 
 If you are required to extend the names with the screen name, please use the following pattern.
 For the screen ‘Main Screen’ the convention would be as follows
 
-![image](https://user-images.githubusercontent.com/55260385/204061561-82ff181b-7eb5-4f3b-98a9-8ef7f3517696.png)
+<img width="565" alt="image" src="https://user-images.githubusercontent.com/55260385/203296716-30d5d48c-d676-4877-b2ee-6cf5ff0550a3.png">
 
 Authors note: I find this complex as **screen names should always be human-readable**, and a screen name should have spaces where needed. The net result is the need to shorten or abbreviate the screen name. So that you know, I really hate this approach :)
 
