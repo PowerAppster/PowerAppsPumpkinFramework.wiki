@@ -117,7 +117,7 @@ Screens that differ from the design thinking (unless simple success or navigatio
 
 * Block comments should follow the below layout, if you need to highlight a comment of significance please, insert and mark the comment as IMPORTANT after the first /* comment.
 
-![commented example of the code](https://user-images.githubusercontent.com/55260385/203353809-885f8053-e31f-4cee-bebb-16386f03b1fb.png")
+![commented example of the code](https://user-images.githubusercontent.com/55260385/203353809-885f8053-e31f-4cee-bebb-16386f03b1fb.png)
 
 * Doc strings can be created from block comments using a 3rd party tool from [GitHub - sebastian-muthwill/powerapps-docstring: PowerApps-docstring is a console based, pipeline ready application that automatically generates user and technical documentation for Power Apps.](https://github.com/sebastian-muthwill/powerapps-docstring)
 
